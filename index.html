@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cafe Barista</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Cafe Barista</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+      </nav>
+      <button id="burger-btn" class="burger" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="container">
+        <h2 class="hero-title">Warm coffee, calm mornings</h2>
+        <p class="hero-sub">Handcrafted drinks and a cozy space — brewed with care.</p>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h3>About Cafe Barista</h3>
+      <p>
+        Cafe Barista is a neighborhood coffee shop focused on sustainable sourcing,
+        skilled baristas, and delicious drinks. We roast small batches and serve
+        each cup with attention to detail. Come for the coffee, stay for the warmth.
+      </p>
+    </section>
+
+    <section id="menu" class="menu container">
+      <h3>Menu</h3>
+      <div class="menu-grid">
+        <div class="menu-options">
+          <button class="menu-item" data-key="black">Black Coffee<br><span class="price">$2.50</span></button>
+          <button class="menu-item" data-key="espresso">Espresso Shots<br><span class="price">$3.00</span></button>
+          <button class="menu-item" data-key="iced">Iced Coffee<br><br><span class="price">$3.50</span></button>
+          <button class="menu-item" data-key="latte">Latte<br><span class="price">$4.00</span></button>
+        </div>
+
+        <div class="preview">
+          <div class="preview-frame">
+            <img id="preview-img" src="Images/Black Coffee.jpg" alt="Black Coffee">
+          </div>
+          <div class="preview-info">
+            <div id="preview-name">Black Coffee</div>
+            <div id="preview-price">$2.50</div>
+            <button id="order-btn" class="btn primary">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Cafe Barista</div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
